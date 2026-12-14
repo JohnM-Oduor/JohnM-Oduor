@@ -53,10 +53,17 @@ Outside of coding, you’ll find me expressing creativity through **music 🎶**
 ---
 
 
-## 📈 Activity Graph  
+
+## 📈 Activity Graph
+
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=JohnM-Oduor&theme=tokyo-night&hide_border=true" width="95%" />
+  <img
+    src="https://gitshine.com/graph?username=JohnM-Oduor&theme=tokyo-night&hide_border=true"
+    width="95%"
+    alt="John's GitHub Activity Graph"
+  />
 </div>
+
 
 
 ---
