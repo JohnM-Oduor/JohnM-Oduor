@@ -70,13 +70,13 @@ Outside of coding, you’ll find me expressing creativity through **music 🎶**
 
 <div align="center">
   <img
-    src="https://github-readme-stats.vercel.app/api?username=JohnM-Oduor&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&cache_seconds=86400"
-    width="48%"
+    src="https://github-readme-stats.vercel.app/api?username=JohnM-Oduor&show_icons=true&theme=tokyonight&hide_border=true"
+    width="49%"
     alt="GitHub Statistics"
   />
   <img
     src="https://github-readme-stats.vercel.app/api/top-langs/?username=JohnM-Oduor&layout=compact&langs_count=8&theme=tokyonight&hide_border=true"
-    width="48%"
+    width="49%"
     alt="Most Used Languages"
   />
 </div>
