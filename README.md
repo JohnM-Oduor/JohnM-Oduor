@@ -81,15 +81,6 @@ Outside of coding, you’ll find me expressing creativity through **music 🎶**
   />
 </div>
 
-## 💻 Most Used Languages
-
-<div align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=JohnM-Oduor&layout=compact&langs_count=8&theme=tokyonight&hide_border=true"
-    width="95%"
-    alt="Most Used Programming Languages"
-  />
-</div>
 
 ---
 
