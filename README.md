@@ -66,6 +66,31 @@ Outside of coding, you’ll find me expressing creativity through **music 🎶**
 
 
 
+## 📊 GitHub Statistics
+
+<div align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=JohnM-Oduor&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&cache_seconds=86400"
+    width="48%"
+    alt="GitHub Statistics"
+  />
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=JohnM-Oduor&layout=compact&langs_count=8&theme=tokyonight&hide_border=true"
+    width="48%"
+    alt="Most Used Languages"
+  />
+</div>
+
+## 💻 Most Used Languages
+
+<div align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=JohnM-Oduor&layout=compact&langs_count=8&theme=tokyonight&hide_border=true"
+    width="95%"
+    alt="Most Used Programming Languages"
+  />
+</div>
+
 ---
 
 ## 🌐 **Let's Connect**
